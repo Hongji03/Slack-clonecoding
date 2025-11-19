@@ -1,0 +1,19 @@
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/noonfonts_2107@1.1/Pretendard-Thin.woff') format('woff');
+    font-weight: 100;
+    font-display: swap;
+}
+
+body {
+    background-color: var(--white);
+    padding: 0;
+    margin: 0 auto;
+}
+
+.body {
+    width: 100vw;
+    height: 100vh;
+    margin: 0 auto;
+    color: var(--black);
+}

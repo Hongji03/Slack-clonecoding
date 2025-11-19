@@ -1,0 +1,14 @@
+@charset "UTF-8";
+
+@use "../section/common/main";
+@use "../setting/var";
+
+// common components
+@use "../section/common/nav";
+@use "../section/common/footer";
+
+// section
+@use "../section/home/home";
+@use "../section/login/login";
+@use "../section/price/price";
+@use "../section/talktoslack/talktoslack";

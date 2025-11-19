@@ -1,0 +1,35 @@
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/noonfonts_2107@1.1/Pretendard-Thin.woff') format('woff');
+    font-weight: 100;
+    font-display: swap;
+}
+
+:root {
+    // font
+    --mainfont-body: "Pretendard", sans-serif;
+
+    // color
+    --blue: #6DB7F8;
+    --green: #6DB364;
+    --yellow: #ECC245;
+    --purple: #8721BF;
+    --red: #C01343;
+    --white: #FFFFFF;
+    --black: #000000;
+    
+    --maincolor: #572565;
+    --subcolor: #411E51;
+
+    // style
+    font-family: var(--mainfont);
+    font-size: 14px;
+    line-height: 1.6;
+    font-weight: 400;
+
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-text-size-adjust: 100%;
+}
